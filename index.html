@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Simulator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="weather-sun">
+    <main class="simulator" aria-live="polite">
+      <div class="sky-effects" aria-hidden="true">
+        <div class="sun-rays"></div>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="rain" id="rain"></div>
+        <div class="snow" id="snow"></div>
+      </div>
+
+      <section class="panel" aria-labelledby="title">
+        <p class="eyebrow">INTERACTIVE WEATHER</p>
+        <h1 id="title">Weather Simulator</h1>
+        <p class="intro">Pick a forecast and watch the sky change.</p>
+
+        <label class="weather-picker" for="weather-select">
+          <span>Choose the weather</span>
+          <select id="weather-select" name="weather">
+            <option value="sun">Sun</option>
+            <option value="rain">Rain</option>
+            <option value="snow">Snow</option>
+          </select>
+        </label>
+
+        <div class="weather-card">
+          <div class="icon-stage" aria-hidden="true">
+            <div class="sun-icon"><span></span></div>
+            <div class="rain-icon">
+              <div class="mini-cloud"></div>
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <div class="snow-icon">
+              <div class="mini-cloud"></div>
+              <b>✦</b><b>✦</b><b>✦</b>
+            </div>
+          </div>
+          <div>
+            <p class="weather-name" id="weather-name">Sunny</p>
+            <p class="weather-copy" id="weather-copy">Warm rays and clear blue skies.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
